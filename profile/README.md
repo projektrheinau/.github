@@ -2,10 +2,6 @@
 
 Das ist ein Arbeitstitel - more to come. 
 
-## Interne Dokumentation 
-
-[Inception](https://github.com/projektrheinau/inception/tree/main)
-
 
 <!--
 
