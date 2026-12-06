@@ -2,7 +2,12 @@
 
 Das ist ein Arbeitstitel - more to come. 
 
-## Hi there 👋
+## Inception Workshop vom 2. Dezember 2026 in Rheinau
+
+[inceptioncanvas.md](https://github.com/projektrheinau/inception/blob/main/inceptioncanvas.md)
+
+
+
 
 <!--
 
